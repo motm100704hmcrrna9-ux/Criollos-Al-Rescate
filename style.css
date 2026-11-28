@@ -1,0 +1,153 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4fbfd;
+    color: #333;
+}
+
+header {
+    background: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 10px #0002;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    color: #329fc0;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #329fc0;
+    padding: 12px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.activo {
+    background: #329fc0;
+    color: white;
+}
+
+.portada {
+    height: 350px;
+    background:
+    linear-gradient(#0005, #0005),
+    url("portada.jpg") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.portada h1 {
+    font-size: 42px;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+h2 {
+    color: #329fc0;
+}
+
+h3 {
+    color: #e83283;
+}
+
+.texto {
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #0002;
+    border-bottom: 4px solid #e83283;
+}
+
+.aviso {
+    background: #fff0f6;
+    border-left: 5px solid #e83283;
+    padding: 18px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+.logo-grande {
+    display: block;
+    width: 250px;
+    margin: 20px auto;
+}
+
+.pregunta {
+    background: white;
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 10px;
+    border-left: 4px solid #329fc0;
+}
+
+footer {
+    background: #329fc0;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media(max-width: 700px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .portada h1 {
+        font-size: 30px;
+    }
+}
